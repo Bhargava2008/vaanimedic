@@ -1,0 +1,33 @@
+ASHA workers are the backbone of India’s rural healthcare system. They handle emergencies without advanced medical training and in languages that change every few kilometers. Traditional apps require typing and literacy, which slows down emergency response.
+
+Objective:
+Build a voice-first AI triage assistant that listens to the ASHA worker, understands symptoms in any Indian language, classifies the severity, and delivers clear instructions including ambulance activation if required.
+
+Methods:
+A web-based solution using:
+
+Groq Whisper for speech recognition,
+
+Google Translate for interpretation,
+
+Groq Llama-3.3 model with custom medical safety prompt for structured decision making,
+
+Murf AI for voice output,
+
+Memory-aware sessions to support follow-up questions.
+
+Results:
+The system successfully:
+
+Classified cases into 4 risk levels,
+
+Provided safe, medically accurate first-aid steps,
+
+Triggered ambulance recommendations for critical cases,
+
+Supported Telugu, Hindi, Tamil, Kannada, Marathi, and English with code-mixed speech,
+
+Delivered natural voice output in local style.
+
+Conclusion:
+Vaani-Medic enables fast, hands-free triage and can reduce delay during emergencies in rural settings. It provides ASHA workers decision support while keeping doctors available for escalated cases. It has potential for large-scale deployment and integration with government health systems.

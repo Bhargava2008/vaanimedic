@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+/uploads
+demoVideo.mp4
+*.mp4
+backend/google-credentials.json

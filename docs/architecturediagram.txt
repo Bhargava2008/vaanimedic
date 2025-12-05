@@ -1,0 +1,53 @@
+                ┌─────────────────────────┐
+                │     ASHA Worker         │
+                │ (voice in local language)│
+                └─────────────┬───────────┘
+                              │
+                              ▼
+                     Microphone (Web)
+                              │
+                              ▼
+                   Frontend (JS App)
+                              │
+                              ▼
+              POST /api/asr  (audio blob)
+                              │
+                              ▼
+                 Groq Whisper ASR
+                              │
+                   transcript + lang
+                              │
+                              ▼
+          POST /api/translate (JSON)
+                              │
+                              ▼
+                Google Translate API
+                              │
+          englishTranscript + original
+                              │
+                              ▼
+           POST /api/respond (triage)
+                              │
+                              ▼
+             Groq Llama-3.3 70B model
+        (Custom medical triage prompt)
+                              │
+                JSON structured output:
+              - triageLevel
+              - questions
+              - local instructions
+              - english instructions
+              - ambulance flag
+                              │
+                              ▼
+        If critical: UI shows hospital
+        If most critical: UI triggers 108
+                              │
+                              ▼
+         POST /api/tts (instructions)
+                              │
+                              ▼
+                 Murf TTS (Voice)
+                              │
+                              ▼
+                ASHA hears and acts

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vaani-Medic</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loading-spinner" class="loading-spinner hidden">
+      <div class="spinner"></div>
+      <p>Processing...</p>
+    </div>
+
+    <!-- PAGE 1: LANDING -->
+    <section id="landing-section" class="page active">
+      <div class="hero">
+        <div class="hero-illustration">
+          <div class="illustration-placeholder">
+            <div class="circle-medical">❤️</div>
+            <div class="circle-nurse">👩‍⚕️</div>
+            <div class="circle-phone">🎤</div>
+            <div class="illustration-line"></div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">Vaani–Medic</h1>
+          <h2 class="hero-subtitle">AI Triage Assistant for ASHA Workers</h2>
+          <p class="hero-description">
+            Speak symptoms. Get immediate guidance in your local language.
+          </p>
+
+          <button id="get-started-btn" class="btn-primary">
+            ▶ Get Started
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: TRIAGE -->
+    <section id="triage-section" class="page">
+      <header class="app-header">
+        <button id="back-btn" class="back-btn">←</button>
+
+        <div class="header-logo">
+          <h1>Vaani–Medic</h1>
+        </div>
+
+        <div class="language-pill">
+          <span id="language-badge">Detected: Auto</span>
+        </div>
+      </header>
+
+      <!-- CHAT BOX -->
+      <div id="chat-container" class="chat-container">
+        <div class="message ai-message">
+          <div class="message-header">
+            <span class="sender">AI Assistant</span>
+            <span id="triage-badge" class="triage-badge">ROUTINE</span>
+          </div>
+
+          <div class="message-content">
+            Namaste! 👋 <br />
+            Press mic and describe symptoms.
+          </div>
+        </div>
+      </div>
+
+      <!-- MIC AREA -->
+      <div class="mic-area">
+        <div id="status-text" class="mic-hint">
+          Hold mic & speak for 3–5 seconds
+        </div>
+
+        <button id="mic-button" class="mic-btn">
+          <span class="mic-icon">🎤</span>
+        </button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

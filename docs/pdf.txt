@@ -1,0 +1,60 @@
+Title:
+Vaani-Medic: Voice-Based AI Triage for ASHA Workers
+
+Abstract
+
+
+Introduction
+
+Problem in rural India
+
+Role of ASHA workers
+
+Language challenges
+
+Emergency delays
+
+Methodology
+
+ASR
+
+Translation
+
+Triage model
+
+TTS
+
+Memory sessions
+
+Innovation
+
+Multi-language voice
+
+Code-mixed speech
+
+Structured JSON triage
+
+Danger word detection
+
+Auto ambulance w/ first-aid
+
+Results
+
+Real-time scenario testing
+
+Faster triage
+
+Clear instructions
+
+Local language output
+
+Conclusion
+
+Impact at national scale
+
+Future roadmap
+
+Team Details
+
+Bhargava chandra
+vakkalagaddabhargavachandra@gmail.com
